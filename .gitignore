@@ -1,0 +1,42 @@
+
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Wrangler local data
+.wrangler/
+
+# Logs
+*.log
+logs/
+
+# Database files and backups
+*.db
+*.sqlite
+*.sqlite3
+*.sql-journal
+backups/
+*.bak
+
+# Build output
+dist/
+build/
+coverage/
+
+# Testing
+.nyc_output/
+.vitest/
+
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
